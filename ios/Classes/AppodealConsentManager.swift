@@ -37,6 +37,8 @@ internal final class AppodealConsentManager {
             COPPA: tagForUnderAgeOfConsent
         )
         
+        // Keep the publisher restriction in place even before consent resolution.
+        Appodeal.setNonPersonalized(true)
         ConsentManager.shared.requestConsentInfoUpdate(parameters: parameters) { error in
             if let error = error {
                 let args: [String: String] = ["error": error.localizedDescription]
@@ -95,6 +97,8 @@ internal final class AppodealConsentManager {
             COPPA: tagForUnderAgeOfConsent
         )
         
+        // Keep the publisher restriction in place even before consent resolution.
+        Appodeal.setNonPersonalized(true)
         ConsentManager.shared.requestConsentInfoUpdate(parameters: parameters) { error in
             if let error = error {
                 let args: [String: String] = ["error": error.localizedDescription]

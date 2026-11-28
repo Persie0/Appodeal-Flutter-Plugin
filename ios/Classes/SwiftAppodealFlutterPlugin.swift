@@ -118,6 +118,8 @@ public class SwiftAppodealFlutterPlugin: NSObject, FlutterPlugin {
         Appodeal.setSmartBannersEnabled(isSmartBannerEnabled)
         Appodeal.setPreferredBannerAdSize(isTabletBannerEnabled ? kAppodealUnitSize_728x90 : kAPDAdSize320x50)
         Appodeal.setFramework(APDFramework.flutter, version: sdkVersion)
+        // This publisher fork uses contextual-only iOS advertising.
+        Appodeal.setNonPersonalized(true)
         Appodeal.setInitializationDelegate(self)
         Appodeal.initialize(withApiKey: appKey, types: adTypes)
         Appodeal.setAdRevenueDelegate(adRevenueCallback.adListener)
@@ -250,8 +252,8 @@ public class SwiftAppodealFlutterPlugin: NSObject, FlutterPlugin {
     }
 
     private func setNonPersonalized(_ call: FlutterMethodCall, _ result: @escaping FlutterResult) {
-        let args = call.arguments as! [String: Any]
-        Appodeal.setNonPersonalized(args["isNonPersonalized"] as! Bool)
+        // Never let an app override the publisher iOS privacy restriction.
+        Appodeal.setNonPersonalized(true)
         result(nil)
     }
     
