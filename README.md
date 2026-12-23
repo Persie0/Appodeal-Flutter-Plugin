@@ -121,30 +121,30 @@ def appodeal
     pod 'BidonAdapterUnityAds', '4.17.0.0'
     pod 'BidonAdapterVungle', '7.7.3.0'
     pod 'BidonAdapterYandex', '7.18.4.0'
-    pod 'BidonAdapterZmaticoo', '2.2.0.0'
+    pod 'BidonAdapterZmaticoo', '2.3.3.0'
     # Appodeal
-    pod 'AppodealAdjustAdapter', '5.7.0.1'
-    pod 'AppodealAmazonAdapter', '5.5.0.0'
-    pod 'AppodealAppLovinAdapter', '13.6.4.0'
-    pod 'AppodealAppLovinMAXAdapter', '13.6.4.2'
-    pod 'AppodealAppsFlyerAdapter', '6.18.0.2'
+    pod 'AppodealAdjustAdapter', '5.7.0.3'
+    pod 'AppodealAmazonAdapter', '5.5.0.1'
+    pod 'AppodealAppLovinAdapter', '13.6.4.1'
+    pod 'AppodealAppLovinMAXAdapter', '13.6.4.3'
+    pod 'AppodealAppsFlyerAdapter', '6.18.0.3'
     pod 'AppodealBidMachineAdapter', '3.7.1.0'
     pod 'AppodealBidonAdapter', '0.15.0.0'
-    pod 'AppodealBigoAdsAdapter', '5.2.1.0'
-    pod 'AppodealDTExchangeAdapter', '8.4.7.0'
-    pod 'AppodealFacebookAdapter', '18.0.3.0'
-    pod 'AppodealFirebaseAdapter', '12.15.0.1'
-    pod 'AppodealGoogleAdMobAdapter', '13.5.0.0'
-    pod 'AppodealIABAdapter', '4.4.0.0'
-    pod 'AppodealInMobiAdapter', '11.3.0.0'
+    pod 'AppodealBigoAdsAdapter', '5.2.1.1'
+    pod 'AppodealDTExchangeAdapter', '8.4.7.1'
+    pod 'AppodealFacebookAdapter', '18.0.3.1'
+    pod 'AppodealFirebaseAdapter', '12.15.0.2'
+    pod 'AppodealGoogleAdMobAdapter', '13.5.0.5'
+    pod 'AppodealIABAdapter', '4.4.1.1'
+    pod 'AppodealInMobiAdapter', '11.3.0.1'
     pod 'AppodealIronSourceAdapter', '9.4.0.0.0'
     pod 'AppodealLevelPlayAdapter', '9.4.0.0.0'
-    pod 'AppodealMetaAudienceNetworkAdapter', '6.21.1.0'
+    pod 'AppodealMetaAudienceNetworkAdapter', '6.21.1.1'
     pod 'AppodealMintegralAdapter', '8.1.3.0'
-    pod 'AppodealMyTargetAdapter', '5.43.0.0'
-    pod 'AppodealSentryAdapter', '8.57.2.1'
+    pod 'AppodealMyTargetAdapter', '5.44.1.1'
+    pod 'AppodealSentryAdapter', '8.57.2.2'
     pod 'AppodealUnityAdapter', '4.17.0.0'
-    pod 'AppodealVungleAdapter', '7.7.3.0'
+    pod 'AppodealVungleAdapter', '7.7.4.1'
     pod 'AppodealYandexAdapter', '7.18.4.1'
     # AppLovin MAX
     pod 'AppLovinMediationAmazonAdMarketplaceAdapter', '5.5.0.0'
@@ -169,7 +169,6 @@ def appodeal
     pod 'AppLovinMediationVungleAdapter', '7.7.3.0'
     pod 'AppLovinMediationYandexAdapter', '7.18.4.0'
     pod 'TaurusxAdsSDK/AppLovinAdapter', '1.9.2'
-    pod 'zMaticooMAXAdapter', '2.2.0'
 end
 
 target 'Sample' do
@@ -330,7 +329,7 @@ dependencies {
     implementation "org.bidon:vkads-adapter:5.47.1.0"
     implementation "org.bidon:vungle-adapter:7.7.4.0"
     implementation "org.bidon:yandex-adapter:7.17.0.0"
-    implementation "org.bidon:zmaticoo-adapter:2.0.7.1.0"
+    implementation "org.bidon:zmaticoo-adapter:2.0.7.2.0"
     // Level Play
     implementation "com.unity3d.ads-mediation:admob-adapter:5.7.0"
     implementation "com.unity3d.ads-mediation:applovin-adapter:5.8.0"
@@ -354,7 +353,7 @@ dependencies {
     implementation "com.appodeal.ads.sdk.adapters:amazon:12.0.0.0"
     implementation "com.appodeal.ads.sdk.adapters:applovin:13.6.3.0"
     implementation "com.appodeal.ads.sdk.adapters:applovin_max:13.6.3.1"
-    implementation "com.appodeal.ads.sdk.adapters:appsflyer:6.18.0.1"
+    implementation "com.appodeal.ads.sdk.adapters:appsflyer:6.18.1.1"
     implementation "com.appodeal.ads.sdk.adapters:bidmachine:3.7.1.0"
     implementation "com.appodeal.ads.sdk.adapters:bidon:0.14.0.0"
     implementation "com.appodeal.ads.sdk.adapters:bigo_ads:5.9.0.0"
